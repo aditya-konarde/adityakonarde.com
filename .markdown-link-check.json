@@ -122,6 +122,12 @@
     },
     {
       "pattern": "^https?://(www\\.)?prweb\\.com"
+    },
+    {
+      "pattern": "^https?://hive\\.tuist\\.dev"
+    },
+    {
+      "pattern": "^https?://(www\\.)?prnewswire\\.com"
     }
   ],
   "timeout": "30s",
